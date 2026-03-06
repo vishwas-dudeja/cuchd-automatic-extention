@@ -1,0 +1,22 @@
+{
+  "name": "CUCHD Auto Login",
+  "version": "1.0",
+  "manifest_version": 3,
+
+  "permissions": ["scripting", "storage", "webNavigation", "tabs"],
+  "host_permissions": ["https://students.cuchd.in/*"],
+
+  "background": { "service_worker": "service_worker.js" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Set CUCHD Login Info"
+},
+
+  "content_scripts": [
+    {
+      "matches": ["https://students.cuchd.in/*"],
+      "js": [ "tesseract.min.js", "step2.js" ],
+      "run_at": "document_end"
+    }
+  ]
+}
