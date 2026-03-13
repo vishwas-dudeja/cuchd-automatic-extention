@@ -59,5 +59,3 @@ const firebaseConfig = {
   appId: "1:828726193284:web:710b62550f8b6167bc26d1"
 };
 
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
